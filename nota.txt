@@ -1,7 +1,0 @@
-PS C:\Users\Usuario\Documents\servicio-tecnico> py -m venv venv
-PS C:\Users\Usuario\Documents\servicio-tecnico> .\venv\Scripts\activate
-(venv) PS C:\Users\Usuario\Documents\servicio-tecnico> git config --global user.name "Hector Fernandez"
-(venv) PS C:\Users\Usuario\Documents\servicio-tecnico> git config --global user.email "hectorfernandez0505@gmail.com"
-(venv) PS C:\Users\Usuario\Documents\servicio-tecnico> git init     
-Initialized empty Git repository in C:/Users/Usuario/Documents/servicio-tecnico/.git/
-(venv) PS C:\Users\Usuario\Documents\servicio-tecnico> 
